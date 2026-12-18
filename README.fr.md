@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b7a19e522bff640b12a438ea1871354976700b47be5953c9563bddbecb2f598d -->
+<!-- phil-dev source-sha256=315fdc422fee3f92744f6546f8189643239ae2b1d9542cd085a6e6169ba8a085 -->
 # phil/sitemap
 
 **Le plan de site XML des moteurs de recherche, construit à partir de pages vérifiées et coupé aux limites du
@@ -7,7 +7,7 @@ protocole.**
 phil/sitemap modélise un plan de site sous forme de valeurs. Un `Url` est une page, avec ce que le protocole des plans
 de site permet à un site d'en dire : quand elle a changé pour la dernière fois, à quelle fréquence elle change, son
 rang, la même page dans d'autres langues et les images qu'elle montre. Des fournisseurs ajoutent des pages à un
-`Sitemap` par section, et le plan de site coupe chaque section en fichiers d'au plus 50 000 pages. `XmlWriter` écrit
+`Sitemap` par section, et le plan de site coupe chaque section en fichiers d'au plus 50 000 pages et 50 Mo. `XmlWriter` écrit
 le `urlset` de chaque fichier, avec les variantes `xhtml:link` et l'extension des images, ainsi que le `sitemapindex`
 qui liste les fichiers. Il ne sert ni ne stocke les fichiers.
 
@@ -62,7 +62,7 @@ rassemble les fournisseurs, sert le plan de site et l'écrit dans des fichiers.
 
 ## Prérequis
 
-PHP 8.5 ou plus récent ; `phil/url` 0.1.3, qui requiert les extensions intl, mbstring et URI.
+PHP 8.5 ou plus récent ; `phil/url` 0.1.6, qui requiert les extensions intl, mbstring et URI.
 
 ## Contribuer
 

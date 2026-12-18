@@ -1,6 +1,6 @@
 {
     "name": "phil/sitemap",
-    "description": "Sitemaps as values: pages with their alternates and images, sections cut into files, and the XML of the sitemap protocol",
+    "description": "Sitemap XML for search engines: pages with their translations and images, checked and cut into files at the protocol's limits.",
     "license": "MIT",
     "type": "library",
     "keywords": [
@@ -20,7 +20,7 @@
     "homepage": "https://ph-il.ca",
     "require": {
         "php": ">=8.5",
-        "phil/url": "^0.1.3@dev"
+        "phil/url": "^0.2@dev || ^0.3@dev"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.4"
@@ -39,7 +39,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }

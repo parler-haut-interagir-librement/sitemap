@@ -1,8 +1,27 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/sitemap` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-18
+
+### Added
+
+- A file holds 52,428,800 bytes of XML at most, uncompressed, as the protocol says: `Sitemap::files()` takes
+  `$maxBytes`, `Sitemap::MAX_BYTES` by default, and closes a file before the page that would take it past them or past
+  the pages; long addresses, encoded accents, alternates and images reach the bytes long before the 50,000 pages.
+  `XmlWriter::url()` writes the `<url>` of one page, and `XmlWriter::URLSET_START` and `URLSET_END` what surrounds them.
+- `Url::withImages()`: the same page with the images given only, for a site whose folder of images became private.
+- The reference says what `lastmod` is — the last change a reader would notice, written with its offset — and that
+  Google ignores `changefreq` and `priority`.
+
+### Changed
+
+- Requires `phil/url` 0.2, the minor version published on 2026-12-15, and no earlier one.
+- Accepts `phil/url` 0.3, the minor version its main branch opens, as well as 0.2.
 
 ## 0.1.1-alpha - 2026-11-11
 

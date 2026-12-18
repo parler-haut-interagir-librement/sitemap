@@ -4,7 +4,7 @@
 
 phil/sitemap models a sitemap as values. A `Url` is a page with what the sitemap protocol lets a site say of it: when
 it last changed, how often it changes, how it ranks, the same page in other languages and the images it shows.
-Providers add pages to a `Sitemap` by section, and the sitemap cuts each section into files of 50,000 pages at most.
+Providers add pages to a `Sitemap` by section, and the sitemap cuts each section into files of 50,000 pages and 50 MB at most.
 `XmlWriter` writes each file's `urlset`, with `xhtml:link` alternates and the image extension, and the
 `sitemapindex` that lists the files. It neither serves nor stores the files.
 
@@ -56,7 +56,7 @@ providers, serves the sitemap and writes it as files.
 
 ## Requirements
 
-PHP 8.5 or later; `phil/url` 0.1.3, which requires the intl, mbstring and URI extensions.
+PHP 8.5 or later; `phil/url` 0.1.6, which requires the intl, mbstring and URI extensions.
 
 ## Contributing
 
